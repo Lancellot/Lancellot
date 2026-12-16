@@ -65,8 +65,14 @@ const assis = {
   <em>"O aprendizado nunca termina. Sempre há algo novo para explorar!"</em>
 </p>
 
-<div align="center">
-  <img src="https://github-readme-stats-sigma-five.vercel.app/api?username=Lancellot&show_icons=true&theme=gotham&locale=pt-br" height="150" alt="Estatísticas do GitHub">
-  <img src="https://streak-stats.demolab.com?user=Lancellot&theme=gotham" height="150" alt="Sequência de contribuições">
-</div>
+<table align="center">
+  <tr>
+    <td>
+      <img src="https://github-readme-stats.vercel.app/api?username=Lancellot&show_icons=true&theme=gotham&locale=pt-br&hide_border=true" height="165" />
+    </td>
+    <td>
+      <img src="https://streak-stats.demolab.com?user=Lancellot&theme=gotham&hide_border=true" height="165" />
+    </td>
+  </tr>
+</table>
 
